@@ -4,6 +4,7 @@ Right now I'm:
 
 - an AI engineer on the founding team of [VividSense](https://vividsenselabs.com), a student nonprofit making affordable assistive tech. We've raised $15K, tested with 20+ users, and our prosthetic arm, Dexarm, took 1st of 44 teams at LaunchSB.
 - co-CEO of Atmosphere, an AI assistant plugin for Roblox Studio.
+- building [Ghosthand](https://github.com/WasimVorvoi/GhosthandMCP), an open-source MCP server that lets Claude operate a Windows PC. It finds buttons by their accessibility names instead of guessing from screenshots, and a marker follows each click so you can watch it work. macOS and Linux support is new and still untested.
 - contributing to [Vauxguard](https://zenodo.org/records/22848992), research on zero-shot deepfake voice detection that hit 86% accuracy.
 
 This summer I was an advanced cybersecurity intern at NJCCIC, New Jersey's state cybersecurity agency. Earlier in the year my team placed in the top 2% of the Garden State Cyber CTF.
